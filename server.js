@@ -200,7 +200,13 @@ app.delete("/api/v1/faculty/:id", (req, res) => {
 
     }
 });
-
+app.get("/", (req, res) => {
+  res.send(`
+    <h1>Faculty File Persistence App</h1>
+    <h2>Server is Running Successfully!</h2>
+    <p>Welcome to Faculty File Management System</p>
+  `);
+});
 
 // ==============================
 // START SERVER
